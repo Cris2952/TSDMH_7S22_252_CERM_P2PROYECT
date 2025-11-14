@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_P2P2</string>
+
+    <string name="titulo_principal">Proyecto Colores</string>
+    <string name="lblcolor">Colores</string>
+    <string name="spinner">Selecciona un color</string>
+    <string name="btnac">Aplicar Color</string>
+    <string name="btnagc">Agregar Color</string>
+
+    <string name="titulo_agregar_color">Agregar Color</string>
+    <string name="lblnombrecolor">Nombre del color</string>
+    <string name="lblcodigocolor">Código HEX (#RRGGBB)</string>
+    <string name="btnagregar">Agregar</string>
+    <string name="btncancelar">Cancelar</string>
+    <string name="hint_vacio">.</string>
+
+    <!-- Mensajes -->
+    <string name="msg_color_agregado">Color agregado correctamente</string>
+    <string name="msg_hex_invalido">Formato HEX inválido</string>
+</resources>
